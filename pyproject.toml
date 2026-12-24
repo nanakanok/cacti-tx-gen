@@ -22,6 +22,10 @@ dev = [
     "pytest>=7.0",
     "pytest-cov>=4.0",
 ]
+# Figures drawn by lab/capture.py, lab/trex/validate.py and sim/plot.py
+plot = [
+    "matplotlib",
+]
 
 [project.scripts]
 cacti-tx-gen = "cacti_tx_gen.cli:main"
